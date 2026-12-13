@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="$this.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        AAABAAEAICAAAAEAIACoEAAAFgAAACgAAAAgAAAAQAAAAAEAIAAAAAAAABAAACMuAAAjLgAAAAAAAAAA
+        AAASDQr/Eg0K/xINCv8SDQr/Eg4L/xIOC/8TDgv/Ew8M/xQQDf8VEA7/FRAQ/xUQEf8VERL/FRET/xYS
+        Fv8WExX/FhIV/xYSFf8VERH/FRET/xUQEv8UDxD/FBAP/xQQD/8TDwz/Ew4L/xIOC/8SDQr/Eg4L/xIO
+        C/8TDwz/FA8M/xINCv8RDAn/EQwJ/xIMCv8SDgr/Ew4L/xQPDP8UEA3/FA8O/xQQEP8UERH/FRIU/xQS
+        FP8VEyH/FhMh/xQSG/8VEh3/FRMc/xUSFf8VEhb/FRIU/xQREf8UEBD/FBAP/xQQD/8UDw7/Ew4L/xIN
+        Cv8SDQr/Eg0K/xIOC/8TDwz/EQwJ/xEMCf8RDAn/Eg4K/xMOC/8UEAz/FBAN/xQPD/8VEBH/FRES/xUS
+        FP8UExn/FBMf/xQTJv8UEij/ExEm/xIRJv8TEij/FBIm/xQSH/8UEhr/FBIV/xQSE/8UERH/FA8Q/xQQ
+        D/8UEA7/Ew4L/xINCv8SDQr/Eg0K/xMPC/8RDAn/EQwJ/xIOCv8TDgv/FQ8N/xQQDf8UEBD/FRAS/xUT
+        FP8VExj/FBId/xMRH/8UEiz/GRcq/x4bJf8gHiP/IR8k/x0bI/8XFSn/ExEp/xIRHv8TER3/FBIZ/xUS
+        Ff8UERL/FA8Q/xQQD/8UEA3/Ew4L/xINCv8RDAr/Eg4K/xINCv8SDgr/Ew8L/xQPDP8UDw3/FRAQ/xUR
+        Ev8UExX/EhEa/xERH/8TEiv/GhpT/x4cO/8lIx7/JCIk/xcVE/8aGBX/KCUk/yQiHf8cGzz/GhlU/xMR
+        K/8QDx7/EQ8Y/xMSFv8UExP/FBAQ/xQPDv8UDw3/Eg4L/xINCv8SDgr/Eg8K/xIOC/8UDwz/FBAN/xQP
+        EP8VERL/FBMX/xQRHf8cGSH/HBof/x8dK/8pJ0j/KCUq/yIfH/8dGxr/HRst/yAeMP8eHR3/IyIs/y4s
+        N/8vLlv/IB87/x4eLv8gHzP/ExEf/xMSF/8UEhP/FA8Q/xQPDf8UDwz/Eg0L/xMOC/8SDgr/FA8M/xQQ
+        Df8UDxD/FRES/xQTF/8REB7/Gxoi/ywnI/8sKCf/LCcm/yEeGP8aFhX/Hhsa/yUjJv8bGjL/Hx43/yop
+        Lv8bGzL/Fxcd/yYmJ/80ND3/MzNC/zExQf8aGi7/Dw8c/xMSF/8UEhL/FA8P/xQPDP8TDwz/Ew4L/xMP
+        DP8VEA3/FBAP/xUQEf8UEhX/ExId/xcWHv8hHyv/IyI3/yYiIf8aFhb/Hhka/ycjJP8sKS//JCI5/x0b
+        MP8eHTP/KSdA/zMxPP8qKTP/Ghsn/xkaJP8rKzb/JCRB/yQjO/8YFyj/EhEd/xMRFf8VEBH/FA8O/xQQ
+        Df8TDwz/FRAN/xUQDv8VEBH/FhIT/xISGf8cHCP/JSMg/xkZLv8hIlr/IiEo/y0qLP8tKjL/JyQm/x8d
+        KP8cGzf/ISFY/yIhWv8bGj3/HR0x/yoqOP80NEf/Ly5A/yIhN/8jJWL/Hh45/y0sOv8eHjH/ERAY/xUS
+        E/8UDxD/FBAN/xQQDP8VEA3/FRAQ/xYREv8VFBb/EhIg/yAfJv8pKCf/IB4f/xsaIv8cGzz/IR81/yAe
+        LP8dGxv/IR8l/yEfJ/8iIFn/IiFX/yEhLv8fHzP/GBgk/yAgOv8hIEL/Hx5I/x8fM/8lJTL/MTFC/yEg
+        Nf8RDx7/FBMV/xUQEf8UDw//FRAN/xURDv8WERH/FhIT/xUUGf8SEiX/IB8z/yopKf8fGxr/Kigx/x0b
+        NP8jIl7/IyNc/yYkJf8wLFb/LCls/zY1gv81M4L/LCt0/zc1a/8nJjj/ISFf/yUkZ/8gH0D/LCw7/xsc
+        Jv8wMDz/Hx48/xIRJf8UExn/FRES/xUPEP8UEQ3/FhIQ/xcSFP8WFBb/FBMa/xYVNf8uLWb/JyQj/yUh
+        IP8uKzX/IR8r/yMiWv8qKVj/MC1p/xgUeP8PDlD/FhVm/xYVZ/8ODFT/HBuG/z08gv8tLWL/ISFd/x8f
+        Of8wMED/HBwm/ykpLf8uLm//FRQ3/xMSGv8VEhX/FRES/xURD/8XEhH/FxMS/xcUGf8VFCP/GRg5/zMx
+        R/8lIR3/MSwu/yooLP8fHB3/JyUi/zMva/8kIpn/Ghd0/x0biv8WFGb/FhNn/x0ajv8YFnr/Kimo/0JA
+        hv8tLT//GBgl/ykoNf8mJS3/ISAf/y8vUP8WFTv/FBIh/xUTGf8VERP/FRAR/xYSD/8XFBz/GBUf/xYU
+        Lv8oJTH/NjIt/yYiIv86Njv/JCMv/yooKv8xLVP/Gxl5/w8OOP8REDv/HBp6/yUlq/8lJKn/Gxp8/xEP
+        Q/8ODEL/HBqE/zw6df8kJDn/ICAy/ysqMv8aGhv/Li0t/x0cL/8UEyz/FRIb/xUREf8VEBD/GBMT/xgV
+        Hf8YFiT/FhUs/zs3Pf81MjH/Ozc0/zQxPv8hHzv/LSst/ywpZv8ZF3L/ExE6/xcVUP8qKab/KSqw/ysr
+        r/8qKav/FRNW/xIQP/8VE3P/Kyl0/ycmNP8dHT3/Kik5/ygmJv8tKir/KScx/xQSKv8VEyD/FhIW/xYR
+        E/8YFBT/GBQX/xcVH/8XFSv/LSou/ycjJv8nJkL/JSQ4/yoqXv8vL2T/MzFw/yUjnv8iHn//JyWL/zAw
+        sf80NK//MjKs/y0tsf8jIoz/Ghd8/x8emv8vLnP/Jyhh/yQjWv8cGzP/ISA5/yEfI/8oJiz/FBIq/xQT
+        Hv8WEhf/FhIT/xgUFf8ZFRn/GBUg/xgWLf8mIyj/Hx0f/yAfOv8iIDP/Kypc/zAvYP84Nnj/Hhxt/ysp
+        kP85Nrr/RUHT/zw7t/83OLT/OjjP/y0stv8fHYj/FhVn/zEwd/8oJ13/JSRb/x4dMv8dGzP/HBod/yMh
+        KP8VEyz/FRId/xcTFv8XEhT/GBQV/xkVGP8ZFyH/GRcs/y8sMf8oJCT/Mi8s/ysoNv8lIzz/ODY3/zc0
+        bv8eHFz/HBo9/zg1oP9PS9D/RkXA/0A/wP8+Pcb/KSiT/xEPLf8QD0r/Kihq/ygnLv8gHzv/IyEy/yQh
+        If8jIB//JSIq/xYUKv8WFCL/FxMd/xYSE/8XExL/GBQU/xoXHP8YFi3/MS44/zczL/8sKSn/PDk//ycl
+        MP89Ozz/SkZk/yspi/8gHkX/Pjyg/zk3of80MoT/Ly19/ywqk/8sKo3/DQwo/xsZeP8wLlP/KScu/yQj
+        Lv8tKjH/IBwc/ysmI/8jITD/FRQu/xYUHv8WEhr/FhEP/xkUE/8ZFRb/Ghcd/xcVIv8iIEL/Q0Fa/ykn
+        I/8/Oz7/Ly0z/zEuLf9STkr/UU98/zg1of8yL3D/RkSa/yMhS/8eG0P/NDKM/x4cWf8kIo7/NDFn/zMw
+        Lv8lIiL/LSov/y4rLf8gHBj/Ly1K/xsZPv8UEiL/FhQZ/xcSEv8WEhH/GRQS/xkVFv8aFhn/GBYe/xsa
+        Of9GRHj/NjQy/z05OP9CP0j/Liw3/zw8bf9TU33/XFmF/zEviv8xMH3/MjCN/ysph/8gHW7/IR57/zg0
+        Z/81NFv/LCxf/yYjMP83NDz/KiYm/ykmI/8wL2j/FxU2/xQTGv8WFBb/FxIT/xYSEP8YExD/GRQU/xkV
+        Fv8aFx3/FhUn/zYzQf9LSEj/NTIx/1ZSWP8yMEX/Pz5y/z08cv9samb/dXKM/1NRgf9PTob/R0WA/z47
+        cP9EP1//Ojc1/y8uZf8uLWP/KCY7/z88Qf8mIyL/NjIz/yQiNf8UEif/FBQZ/xYTE/8WERH/FhEP/xcS
+        EP8ZFBP/GRUV/xoXGf8VEyD/PTpB/1tYVv9FQkL/Pz1F/zIwT/8uLD7/Mi86/zw5Of9eW17/VFJV/0VE
+        c/9CQXT/REFJ/0A+Qf8tKiv/JyYv/yMhNv8jI0L/MjA3/zQxMP85NjT/JiQt/xISH/8WFBb/FxIT/xYR
+        EP8WEQ7/FxIP/xgTEf8ZFBX/GxcX/xUSGv87OED/ZWBc/zo3Sv82N2v/PDg//1xYWP9RTlf/OTY9/ysn
+        MP8yL0n/PDpt/zc1aP8tK0j/JyUu/ysoKv82Mjf/OjU7/yQiLv8pKWH/LSs+/0A8Of8jISn/ExIZ/xcT
+        FP8WERL/FhEP/xYRDv8XEg//GBMQ/xkUEv8aFRb/GhYY/xwaI/82ND7/SEVO/zIwQv9DQD//Ojc3/1RR
+        Uf9ua27/VVNa/zIvP/86OUn/OjlI/zIwP/9EQET/RkJC/zYyM/8rJyb/LSoq/yAfNv8qKDP/JSQt/xUV
+        H/8WExX/FxIT/xYREP8VEA3/FRAN/xYSDv8YEhD/GBMR/xoVFP8cGBn/Hh0h/xUUIf80MTn/Yl1Z/25q
+        av9oZmX/REI9/zU0Mf9TUFD/WVZV/y4sRv8xMEr/V1NR/0I+Pv8qJiT/Kycg/zUxL/85Nzb/NzUx/x8e
+        J/8RER3/FhUX/xcSE/8WERL/FhEO/xURDf8UDwz/FhEN/xcSD/8YExD/GRQR/xsWFf8dGhr/HRkc/xwZ
+        I/9GQ0v/V1Rb/2xqfP+Fhan/Yl9m/zo3Nv8/Ozv/PTtL/zw6Sv88OTf/Mi4s/0NARv9HRW7/NjRG/y8t
+        Mv8nJi3/FRUe/xYVF/8XExT/FhIS/xYRD/8VEQ3/FBAN/xMODP8WEg3/FhEO/xcSD/8YExD/GRQR/xoW
+        FP8cFxf/GxcZ/xcUG/8VEyL/Ghgv/zU0Yv9VU3D/aWRg/0tHR/80Lyz/NTEt/05KSf9UUEv/OTdZ/yYl
+        WP8WFiv/ExMh/xQUGv8WFRb/FhQU/xYSE/8WERD/FREN/xQQDf8TDgv/Ew4L/xURDf8WEQ3/FhEO/xcS
+        EP8YEhD/GRQS/xoWFP8bFhb/HRkZ/x4aHf8dGiL/GBYf/xgWKP81MkL/SkZN/0ZDSf9BPkT/RkNK/yoo
+        PP8WFS3/FRQd/xcWHv8XFxn/FxYV/xYUFP8WEhP/FhIQ/xYRDv8VEA3/Ew4L/xMOC/8TDgz/FRAN/xUQ
+        Df8WEQ3/FhEO/xcSD/8YExD/GRQR/xoVE/8bFhb/HBcX/xwYGP8eGh3/HRoh/xgWI/8YFif/Ghgo/xoY
+        KP8XFSf/FxUk/xkYIP8YFxv/FxYW/xcVFf8XFBT/FxQS/xYSD/8WEQ7/FREN/xQPDP8TDgr/Ew4L/xMO
+        C/8VEQ3/FRAN/xUQDf8WEQ3/FhEO/xcSD/8YExD/GBMQ/xkUEf8aFRP/GxYV/xwXGP8cFxf/HRon/xwZ
+        Iv8bGBz/Gxgd/xsYHv8aFhf/GRYX/xkVFv8YFBT/GBQS/xcTEP8WEg7/FhEO/xUQDf8UDwz/Ew8L/xIO
+        C/8SDgr/Ew8L/xUQDf8VEA3/FRAN/xUQDf8WEg3/FhIO/xcSD/8YExD/GBMQ/xgUEP8aFRL/GxYU/xsW
+        Ff8bFxf/GxcZ/xsXGP8aFhj/GhYX/xkUFP8ZFBT/GRQT/xcTEP8XEg//FhIP/xYSDv8VEA3/FA8M/xMO
+        C/8TDgv/Eg0K/xIOC/8TDwz/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+        AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=
+</value>
+  </data>
+</root>
